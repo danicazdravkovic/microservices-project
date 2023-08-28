@@ -1,0 +1,7 @@
+com\masterproject\inventoryservice\controller\InventoryController.class
+com\masterproject\inventoryservice\dto\InventoryResponse$InventoryResponseBuilder.class
+com\masterproject\inventoryservice\repository\InventoryRepository.class
+com\masterproject\inventoryservice\dto\InventoryResponse.class
+com\masterproject\inventoryservice\model\Inventory.class
+com\masterproject\inventoryservice\InventoryServiceApplication.class
+com\masterproject\inventoryservice\service\InventoryService.class

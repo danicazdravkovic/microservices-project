@@ -1,0 +1,17 @@
+#Umesto celog JDK koristimo eclipse jre kako bismo zauzeli manje memorije
+FROM eclipse-temurin:17.0.4.1_1-jre as builder
+#U ovom folderu ce biti smesteni slojevi linija 12-15 koji su ekstraktovani komandom iz 6.reda
+WORKDIR extracted
+ADD target/*.jar app.jar
+RUN java -Djarmode=layertools -jar app.jar extract
+
+FROM eclipse-temurin:17.0.4.1_1-jre
+#u application folder se kopiraju svi slojevi od 12-14
+WORKDIR application
+#dole su nabrojani slojevi aplikacije
+COPY --from=builder extracted/dependencies/ ./
+COPY --from=builder extracted/spring-boot-loader/ ./
+COPY --from=builder extracted/snapshot-dependencies/ ./
+COPY --from=builder extracted/application/ ./
+EXPOSE 8080
+ENTRYPOINT ["java", "org.springframework.boot.loader.JarLauncher"]

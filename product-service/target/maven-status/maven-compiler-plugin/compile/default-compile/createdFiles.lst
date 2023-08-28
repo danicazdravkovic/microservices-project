@@ -1,0 +1,10 @@
+com\masterproject\productservice\dto\ProductResponse$ProductResponseBuilder.class
+com\masterproject\productservice\ProductServiceApplication.class
+com\masterproject\productservice\dto\ProductResponse.class
+com\masterproject\productservice\service\ProductService.class
+com\masterproject\productservice\model\Product$ProductBuilder.class
+com\masterproject\productservice\dto\ProductRequest$ProductRequestBuilder.class
+com\masterproject\productservice\dto\ProductRequest.class
+com\masterproject\productservice\repository\ProductRepository.class
+com\masterproject\productservice\controller\ProductController.class
+com\masterproject\productservice\model\Product.class

@@ -1,0 +1,11 @@
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\dto\InventoryResponse.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\dto\OrderLineItemsDto.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\controller\OrderController.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\OrderServiceApplication.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\model\Order.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\service\OrderService.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\dto\OrderRequest.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\event\OrderPlacedEvent.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\config\WebClientConfig.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\model\OrderLineItems.java
+C:\Users\nodas\Desktop\Master rad\Aplikacija\microservices-new\order-service\src\main\java\com\masterproject\orderservice\repository\OrderRepository.java

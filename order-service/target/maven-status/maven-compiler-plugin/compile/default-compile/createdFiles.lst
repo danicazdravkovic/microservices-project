@@ -1,0 +1,12 @@
+com\masterproject\orderservice\dto\OrderLineItemsDto.class
+com\masterproject\orderservice\config\WebClientConfig.class
+com\masterproject\orderservice\dto\InventoryResponse.class
+com\masterproject\orderservice\dto\OrderRequest.class
+com\masterproject\orderservice\service\OrderService.class
+com\masterproject\orderservice\OrderServiceApplication.class
+com\masterproject\orderservice\repository\OrderRepository.class
+com\masterproject\orderservice\controller\OrderController.class
+com\masterproject\orderservice\model\Order.class
+com\masterproject\orderservice\dto\InventoryResponse$InventoryResponseBuilder.class
+com\masterproject\orderservice\event\OrderPlacedEvent.class
+com\masterproject\orderservice\model\OrderLineItems.class
